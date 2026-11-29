@@ -1,15 +1,40 @@
 export default function App() {
+  function signUp(formData) {
+    const email = formData.get("email");
+    const password = formData.get("password");
+    console.log(password);
+  }
 
   return (
-
     <>
+     <h1>Forms: Textarea and DefaultValue</h1>
 
-      <h1>Forms: Textarea and DefaultValue</h1>
+    <section>
+      <h1>Signup form</h1>
+      <form action={signUp}>
+        <label htmlFor="email">Email:</label>
+        <input
+          id="email"
+          defaultValue="joe@schmoe.com"
+          type="email"
+          name="email"
+          placeholder="joe@schmoe.com"
+          />
 
-      <main></main>
+        <label htmlFor="password">Password:</label>
+        <input
+          id="password"
+          defaultValue="password123"
+          type="password"
+          name="password"
+          />
 
-    </>
+        <label htmlFor="description">Description</label>
+      <textarea name="description" id="description">default value</textarea>
 
-  )
-
+        <button>Submit</button>
+      </form>
+    </section>
+          </>
+  );
 }

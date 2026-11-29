@@ -115,3 +115,18 @@ legend {
   padding: 0 0.5rem;
 }
 /* custom css */
+
+
+fieldset {
+    border: 1px solid #262626;
+    margin-bottom: 20px;
+}
+textarea {
+    margin-bottom: 20px;
+}
+
+form {
+    padding-inline: 40px;
+    display: flex;
+    flex-direction: column;
+}
