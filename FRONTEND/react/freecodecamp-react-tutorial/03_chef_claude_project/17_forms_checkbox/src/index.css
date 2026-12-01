@@ -115,3 +115,29 @@ legend {
   padding: 0 0.5rem;
 }
 /* custom css */
+
+label {
+    margin-bottom: 4px;
+}
+
+input[type="email"], input[type="password"] {
+    height: 2rem;
+    text-indent: 10px;
+    margin-bottom: 20px;
+}
+
+
+textarea {
+    margin-bottom: 20px;
+}
+
+input[type="checkbox"], input[type="radio"] {
+    margin-right: 30px;
+}
+
+fieldset {
+    border: 1px solid #262626;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
