@@ -105,6 +105,8 @@ fieldset {
   border-radius: 4px;
   padding: 1rem 1.25rem;
   margin-bottom: 1.25rem;
+  display: flex;
+  flex-direction: column;
 }
 
 legend {
@@ -115,3 +117,4 @@ legend {
   padding: 0 0.5rem;
 }
 /* custom css */
+
