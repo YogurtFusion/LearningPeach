@@ -115,3 +115,9 @@ legend {
   padding: 0 0.5rem;
 }
 /* custom css */
+
+.btn{
+  padding: 0.4rem 0.6rem;
+  font-size: 8px;
+  font-weight: 800;
+}
