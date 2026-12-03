@@ -5,7 +5,7 @@ const userSchema = new mongoose.Schema(
   {
     //   username:String
     username: {
-      type: String,
+      type: String,// type is required 
       required: true,
       unique: true,
       lowercase: true,
@@ -27,4 +27,4 @@ const userSchema = new mongoose.Schema(
   },
 );
 
-export const User = mongoose.model("User", userSchema);
+export const User = mongoose.model("User", userSchema); // what should be the name and which should be it based
