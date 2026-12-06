@@ -6,7 +6,8 @@ export default function App() {
 
       <h1>Conditional Rendering: Ternary</h1>
 
-      <main></main>
+
+      <main>Read 21 & 22 jokes file for ternary and othre Conditional rendring</main>
 
     </>
 

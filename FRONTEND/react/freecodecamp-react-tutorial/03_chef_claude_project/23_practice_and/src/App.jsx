@@ -6,7 +6,7 @@ export default function App() {
 
       <h1>Practice: &&</h1>
 
-      <main>Read 21 & 22</main>
+      <main>Read 21 & 22 jokes file for Conditional redering</main>
 
     </>
 
