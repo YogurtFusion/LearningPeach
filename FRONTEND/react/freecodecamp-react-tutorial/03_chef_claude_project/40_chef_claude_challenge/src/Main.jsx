@@ -36,10 +36,7 @@ export default function Main() {
         <button className="add-ingredient-btn">Add ingredient</button>
       </form>
       {ingredients.length > 0 ? (
-         <IngredientsList
-              ingredients={ingredients}
-              toggle={toggleRecipe}
-              />
+        <IngredientsList ingredients={ingredients} toggle={toggleRecipe} />
       ) : null}
       {recipeShown && <ClaudeRecipe />}
     </main>

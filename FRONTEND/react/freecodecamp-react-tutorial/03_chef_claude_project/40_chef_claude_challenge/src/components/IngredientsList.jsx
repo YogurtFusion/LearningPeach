@@ -1,12 +1,10 @@
 export const IngredientsList = (props) => {
-
-  const ingredientsListItems  = props.ingredients.map((ingredient, index)=>(
-    <li key={index} > {ingredient} </li>
-  ))
+  const ingredientsListItems = props.ingredients.map((ingredient, index) => (
+    <li key={index}> {ingredient} </li>
+  ));
 
   return (
     <>
-
       <section>
         <h2>Ingredients on hand:</h2>
         <ul className="ingredients-list" aria-live="polite">
