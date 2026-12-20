@@ -115,3 +115,11 @@ legend {
   padding: 0 0.5rem;
 }
 /* custom css */
+
+.button-off{
+  opacity: 0.1;
+}
+
+.button-on{
+  opacity: 1;
+}
