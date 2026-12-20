@@ -9,7 +9,7 @@ export default function App(props) {
       <Pad key={i.id} id={i.id} on={i.on} color={i.color} toggle={toggle} />
     );
   });
-  
+
   function toggle(id) {
     console.log(id);
     setPadsArray((prevpads) =>
@@ -26,12 +26,23 @@ export default function App(props) {
   // If it helps you read it out loud, say:
 
   // "Copy everything from PadId, then put !PadId.on into the on slot."
+
+  function toggleoff() {
+    setPadsArray((prev) => {
+      return prev.map((items) => {
+        return { ...items, on: false };
+      });
+    });
+  }
+
   return (
     <>
       <h1>Challenge Part 4.2 Shared State</h1>
       <h1>Challenge Part 4.3 Updating Item in Array</h1>
 
       <main>{butttonElement}</main>
+
+      <button onClick={toggleoff}>turn all off</button>
     </>
   );
 }
