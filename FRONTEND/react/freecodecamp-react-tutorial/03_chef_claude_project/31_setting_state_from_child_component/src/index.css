@@ -115,3 +115,63 @@ legend {
   padding: 0 0.5rem;
 }
 /* custom css */
+
+
+main {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background-color: white;
+    width: 200px;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    height: 350px;
+}
+
+.card .avatar {
+    width: 100%;
+    padding: 10%;
+    padding-bottom: 0;
+}
+
+.card .name {
+    margin-block: 13px;
+    color: #333333;
+}
+
+.card .info {
+    padding: 10px;
+}
+
+.card .favorite {
+    width: 25px;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+
+.card .contact {
+    font-size: 0.75rem;
+    color: gray;
+    margin-block: 7px;
+}
+
+.card .favorite img{
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.card .favorite-button {
+    border: none;
+    background: transparent;
+    padding: 0;
+}
+
+.card .favorite-button:active {
+    transform: none;
+    box-shadow: none;
+}
