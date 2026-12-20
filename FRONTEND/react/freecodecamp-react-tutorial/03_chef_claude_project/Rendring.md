@@ -1,0 +1,1 @@
+even though a fucntion or props is not getting usedÍÍ right now still it wound be rerender with app.jsx
