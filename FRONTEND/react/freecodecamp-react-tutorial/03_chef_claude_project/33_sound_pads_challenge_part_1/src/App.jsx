@@ -4,12 +4,9 @@ export default function App(props) {
   const [padsArray, setPadsArray] = useState(pads);
   const butttonElement = padsArray.map((i) => {
     return (
-      <button style={ props.darkmode? { background: "#222" }:{background:"#ccc"} } key={i.id}>
+      <button style={{ background: i.color }} key={i.id}>
         {" "}
       </button>
-      // <button style={{ background: i.color }} key={i.id}>
-      //   {" "}
-      // </button>
     );
   });
   return (
